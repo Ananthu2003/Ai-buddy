@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "JARVIS",
+    "slug": "jarvis-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.personal.jarvis",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "JARVIS uses your microphone to transcribe voice requests.",
+        "NSSpeechRecognitionUsageDescription": "JARVIS uses speech recognition to turn your voice into text."
+      }
+    },
+    "android": {
+      "package": "com.personal.jarvis",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#080D18"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#080D18"
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow JARVIS to use the microphone for voice requests.",
+          "speechRecognitionPermission": "Allow JARVIS to transcribe your voice requests."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}

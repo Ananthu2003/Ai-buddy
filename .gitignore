@@ -1,0 +1,27 @@
+node_modules/
+.expo/
+.expo-export-check/
+dist/
+web-build/
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Android build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+
+# Debug/crash artifacts
+jarvis-crash.txt
